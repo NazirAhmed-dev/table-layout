@@ -1,23 +1,37 @@
+<div align="center">
+
 # Responsive HTML Table
 
-A small front-end learning project that demonstrates how to structure tabular information with semantic HTML and present it with responsive CSS.
+**A clean, semantic table layout with responsive horizontal scrolling.**
 
-## Project overview
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Learning%20Project-blue?style=for-the-badge)
 
-The page displays a sample directory with four columns: name, programme, fee, and age. The content is static demonstration data; it is not connected to a real organisation or database.
+</div>
+
+---
+
+## Overview
+
+A small front-end learning project demonstrating how to structure tabular information with semantic HTML and present it with responsive CSS.
+
+The page displays a sample directory with four columns: name, programme, fee and age. All displayed records are static demonstration data.
 
 ## Features
 
 - Semantic table markup with a caption
 - Column headings using table header cells and `scope="col"`
-- Readable spacing, typography, and row hover feedback
-- Horizontal scrolling for narrow screens
-- Responsive page spacing and table layout
+- Readable spacing, typography and row hover feedback
+- Horizontal scrolling on narrow screens
+- Responsive page spacing and table presentation
 
 ## Technologies
 
-- HTML5
-- CSS3
+| Technology | Purpose |
+|---|---|
+| HTML5 | Semantic table structure and sample content |
+| CSS3 | Styling, spacing and responsive behaviour |
 
 ## Run locally
 
@@ -25,37 +39,40 @@ The page displays a sample directory with four columns: name, programme, fee, an
 2. Keep `table.html` and `styles.css` in the same folder.
 3. Open `table.html` in a modern browser.
 
-No dependencies, package manager, or build tools are required.
+No dependencies, package manager or build tools are required.
 
 ## Project structure
 
 ```text
 table-layout/
-├── table.html   # Semantic table structure and sample rows
-├── styles.css   # Page and responsive table styling
+├── table.html    # Semantic table structure and sample rows
+├── styles.css    # Page and responsive table styling
 ├── README.md
 └── LICENSE
 ```
 
-## What this project demonstrates
+## What I practised
 
-- **Table structure:** `table`, `caption`, `thead`, `tbody`, `tr`, `th`, and `td` have distinct roles.
-- **Accessible headings:** `scope="col"` identifies each column heading for assistive technology.
-- **Responsive overflow:** a wrapper with horizontal scrolling keeps the table usable on small screens without forcing the entire page wider.
-- **CSS presentation:** spacing, borders, typography, and hover states make the data easier to scan.
+- **Table structure:** using `table`, `caption`, `thead`, `tbody`, `tr`, `th` and `td`.
+- **Accessible headings:** using `scope="col"` to identify column headings.
+- **Responsive overflow:** allowing horizontal scrolling on small screens without widening the whole page.
+- **CSS presentation:** applying spacing, borders, typography and hover states to improve readability.
 
 ## Limitations
 
-This is a static HTML/CSS exercise. It does not provide real employee records, sorting, filtering, editing, authentication, or database storage. The sample names and values are illustrative only.
+This is a **static HTML/CSS exercise**. It does not provide real employee records, sorting, filtering, editing, authentication or database storage. The sample names and values are illustrative only.
 
 ## Future improvements
 
-- Add JavaScript sorting and filtering.
-- Add pagination for larger datasets.
-- Load records from a documented API.
-- Add automated accessibility and browser tests.
-- Replace sample content with clearly labelled fictional test data if the project is expanded.
+- Add JavaScript sorting and filtering
+- Add pagination for larger datasets
+- Load records from a documented API
+- Add automated accessibility and browser tests
 
 ---
 
-Created by **Nazir Ahmed** as part of my front-end development learning journey.
+<div align="center">
+
+Built by **Nazir Ahmed** · Front-end development practice
+
+</div>
