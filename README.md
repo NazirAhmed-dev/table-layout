@@ -1,36 +1,46 @@
-# HTML Employee Table
+# Responsive HTML Table
 
-A beginner HTML project that displays sample employee and course information in a structured table.
+A small HTML and CSS project demonstrating how to organise sample information in a readable, responsive table.
+
+## Preview locally
+
+1. Clone or download this repository.
+2. Open `table.html` in a modern browser.
+3. Keep `styles.css` beside the HTML file.
+
+No packages or build tools are required.
 
 ## Features
 
-- Table headings for name, program, fees, and age
-- Multiple sample data rows
-- Basic HTML table structure using rows, header cells, and data cells
-- Simple page heading and table alignment
+- Semantic table headings and caption
+- Sample employee/program data
+- Responsive horizontal scrolling on narrow screens
+- Clear spacing, typography, and hover feedback
 
-## Run locally
+## Tech stack
 
-1. Clone or download this repository.
-2. Open `table.html` in a modern web browser.
+- HTML5
+- CSS3
 
-No dependencies or build tools are required.
+## Project structure
 
-## Technology
+```text
+table-layout/
+├── table.html   # Table markup and sample data
+├── styles.css   # Responsive table styling
+└── README.md
+```
 
-- HTML
+## Scope
 
-## Learning goals
-
-This project is intended to practise HTML table elements and understand how tabular data is organised.
+The rows contain demonstration data only. This is a static front-end exercise; it has no database or dynamic employee management features.
 
 ## Future improvements
 
-- Move presentation styles into a separate CSS file.
-- Use a responsive layout for smaller screens.
-- Improve table accessibility with a caption and appropriate header scopes.
-- Replace sample entries with non-personal demonstration data.
+- Add sorting and filtering with JavaScript.
+- Load records from an API.
+- Add pagination and tests if the project grows.
 
 ---
 
-A front-end fundamentals practice project.
+Created by **Nazir Ahmed** while practising front-end development.
